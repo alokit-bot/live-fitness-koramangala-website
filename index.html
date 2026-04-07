@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Fitness Koramangala | #1 Rated Gym</title>
+<style>
+  :root { --orange: #FF6B00; --dark: #0d0d0d; --card: #1a1a1a; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background: var(--dark); color: #fff; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 5%; background: rgba(13,13,13,0.95); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #222; }
+  .logo { font-size: 1.4rem; font-weight: 800; color: var(--orange); letter-spacing: 1px; }
+  nav a { color: #ccc; text-decoration: none; margin-left: 1.5rem; font-size: 0.9rem; }
+  nav a:hover { color: var(--orange); }
+  .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 4rem 5%;
+    background: linear-gradient(135deg, #0d0d0d 0%, #1a0a00 50%, #0d0d0d 100%); position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(255,107,0,0.15) 0%, transparent 70%); top: 50%; left: 50%; transform: translate(-50%,-50%); }
+  .badge { display: inline-block; background: var(--orange); color: #fff; padding: 0.4rem 1.2rem; border-radius: 20px; font-size: 0.85rem; font-weight: 700; letter-spacing: 1px; margin-bottom: 1.5rem; }
+  h1 { font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 900; line-height: 1.1; margin-bottom: 1rem; }
+  h1 span { color: var(--orange); }
+  .hero p { font-size: 1.2rem; color: #aaa; max-width: 600px; margin-bottom: 2rem; }
+  .stars { color: var(--orange); font-size: 1.5rem; margin-bottom: 0.5rem; }
+  .rating-text { color: #ccc; font-size: 0.9rem; margin-bottom: 2.5rem; }
+  .btn { display: inline-block; background: var(--orange); color: #fff; padding: 1rem 2.5rem; border-radius: 50px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: transform 0.2s, box-shadow 0.2s; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(255,107,0,0.4); }
+  .btn-outline { background: transparent; border: 2px solid var(--orange); color: var(--orange); margin-left: 1rem; }
+  section { padding: 5rem 5%; }
+  .section-title { font-size: 2rem; font-weight: 800; text-align: center; margin-bottom: 0.5rem; }
+  .section-subtitle { color: #888; text-align: center; margin-bottom: 3rem; }
+  .orange { color: var(--orange); }
+  .programs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+  .program-card { background: var(--card); border-radius: 12px; padding: 2rem; border: 1px solid #2a2a2a; transition: border-color 0.3s; }
+  .program-card:hover { border-color: var(--orange); }
+  .program-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+  .program-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+  .program-card p { color: #888; font-size: 0.9rem; line-height: 1.6; }
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+  .why-card { text-align: center; padding: 2rem; background: var(--card); border-radius: 12px; }
+  .why-icon { font-size: 2rem; margin-bottom: 1rem; }
+  .why-card h3 { font-weight: 700; margin-bottom: 0.5rem; }
+  .why-card p { color: #888; font-size: 0.9rem; }
+  .cta-section { background: linear-gradient(135deg, #1a0800, #0d0d0d); border-top: 1px solid #2a2a2a; text-align: center; }
+  .cta-section h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 1rem; }
+  .cta-section p { color: #aaa; margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+  .location-info { display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; margin-top: 3rem; }
+  .location-item { text-align: center; }
+  .location-item .label { color: #888; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.3rem; }
+  .location-item .value { font-weight: 700; font-size: 1rem; }
+  footer { background: #000; text-align: center; padding: 1.5rem; color: #555; font-size: 0.8rem; border-top: 1px solid #1a1a1a; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">⚡ LIVE FITNESS</div>
+  <div>
+    <a href="#programs">Programs</a>
+    <a href="#why">Why Us</a>
+    <a href="#join">Join Now</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="badge">★ #1 RATED GYM IN KORAMANGALA</div>
+  <h1>Transform Your Body.<br><span>Transform Your Life.</span></h1>
+  <p>Koramangala's most-loved fitness community. Expert trainers, proven results, real people.</p>
+  <div class="stars">★★★★★</div>
+  <div class="rating-text">4.9 stars · 973 Google Reviews</div>
+  <div>
+    <a href="#join" class="btn">Start Your Journey</a>
+    <a href="#programs" class="btn btn-outline">View Programs</a>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="section-title">Our <span class="orange">Programs</span></div>
+  <div class="section-subtitle">Whatever your goal, we have a path to get you there</div>
+  <div class="programs-grid">
+    <div class="program-card">
+      <div class="program-icon">🏋️</div>
+      <h3>Strength Training</h3>
+      <p>Build muscle, increase strength, and transform your physique with our expert-led weight training programs.</p>
+    </div>
+    <div class="program-card">
+      <div class="program-icon">🔥</div>
+      <h3>HIIT & Cardio</h3>
+      <p>High-intensity interval training that burns fat fast and keeps your metabolism fired up all day.</p>
+    </div>
+    <div class="program-card">
+      <div class="program-icon">🧘</div>
+      <h3>Yoga & Flexibility</h3>
+      <p>Balance your fitness routine with mindful movement, improved flexibility, and stress relief.</p>
+    </div>
+    <div class="program-card">
+      <div class="program-icon">🥊</div>
+      <h3>Functional Fitness</h3>
+      <p>Train for real life with functional movements that build strength, agility, and coordination.</p>
+    </div>
+    <div class="program-card">
+      <div class="program-icon">👟</div>
+      <h3>Personal Training</h3>
+      <p>One-on-one attention from certified trainers who build a program just for your body and goals.</p>
+    </div>
+    <div class="program-card">
+      <div class="program-icon">👥</div>
+      <h3>Group Classes</h3>
+      <p>Energy-packed group sessions that keep you motivated and build a sense of community.</p>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="background: #111;">
+  <div class="section-title">Why <span class="orange">Choose Us</span></div>
+  <div class="section-subtitle">Real people, real results — 973 reviews don't lie</div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon">🏆</div>
+      <h3>4.9★ Rated</h3>
+      <p>Koramangala's highest-rated gym with 973 verified Google reviews</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">👨‍💼</div>
+      <h3>Expert Trainers</h3>
+      <p>Certified coaches who know your name, your goals, and your limits</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">🤝</div>
+      <h3>Community First</h3>
+      <p>A welcoming environment where everyone from beginner to elite feels at home</p>
+    </div>
+    <div class="why-card">
+      <div class="why-icon">📈</div>
+      <h3>Real Results</h3>
+      <p>Proven transformation stories from members across Koramangala and beyond</p>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="cta-section">
+  <h2>Ready to <span class="orange">Get Started?</span></h2>
+  <p>Join hundreds of members who've already transformed their lives at Live Fitness Koramangala.</p>
+  <a href="tel:+919738817224" class="btn">📞 Call Us Today</a>
+  <div class="location-info">
+    <div class="location-item">
+      <div class="label">Location</div>
+      <div class="value">Koramangala, Bangalore</div>
+    </div>
+    <div class="location-item">
+      <div class="label">Phone</div>
+      <div class="value">+91 97388 17224</div>
+    </div>
+    <div class="location-item">
+      <div class="label">Rating</div>
+      <div class="value">4.9★ (973 reviews)</div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Live Fitness Koramangala · Koramangala, Bangalore</footer>
+</body>
+</html>
